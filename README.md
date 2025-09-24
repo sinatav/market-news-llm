@@ -17,7 +17,7 @@ pip install -r requirements
 ```
 3. Run server:
 ```bash
-uvicorn src.api.server:app -reload
+uvicorn src.market_news_llm.api.server:app-reload
 ```
 4. Example:
 - `POST /analyze` with JSON `{"tickers":["AAPL","BTC/USDT"], "per_ticker": 3}` returns LLM analyses.
