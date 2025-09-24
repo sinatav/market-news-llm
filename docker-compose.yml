@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  market-news-llm:
+    image: python:3.11-slim
+    container_name: market-news-llm
+    working_dir: /app
+    volumes:
+      - ./:/app
+    env_file:
+      - .env
+    command: >
+      sh -c "pip install --upgrade pip &&
+             pip install -e .[dev] &&
+             python -m market_news_llm.main"
+    tty: true

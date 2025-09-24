@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "market-news-llm"
+version = "0.1.0"
+description = "LLM-based stock and crypto news analyzer and signal generator."
+authors = [
+    { name = "Sina Tavakkoli", email = "stavakkoli1999@gmail.com" }
+]
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+keywords = ["stocks", "crypto", "news", "LLM", "trading", "finance"]
+classifiers = [
+    "Programming Language :: Python :: 3.10",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent"
+]
+
+[project.urls]
+"Homepage" = "https://github.com/sinatav/market-news-llm"
+"Repository" = "https://github.com/sinatav/market-news-llm"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov",
+    "black",
+    "flake8",
+    "isort"
+]
+
+[project.dependencies]
+yfinance = "^0.2.28"
+ccxt = "^3.0.0"
+requests = "^2.31.0"
+python-dotenv = "^1.0.0"
