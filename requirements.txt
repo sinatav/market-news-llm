@@ -1,2 +1,6 @@
 dotenv==0.9.9
 requests==2.32.4
+numpy=1.24.4
+setuptools==59.2.0
+ccxt==4.5.5
+yfinance==0.2.66
