@@ -1,4 +1,4 @@
-from src.market_news_llm.utils.text_cleaner import clean_text
+from market_news_llm.utils.text_cleaner import clean_text
 
 def test_clean_basic():
     s = "Iran attacked Israel — oil prices up. See https://news.example.com"

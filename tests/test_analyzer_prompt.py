@@ -1,4 +1,4 @@
-from src.market_news_llm.analyzer.news_analyzer import NewsAnalyzer
+from market_news_llm.analyzer.news_analyzer import NewsAnalyzer
 
 def test_build_prompt_shape():
     na = NewsAnalyzer()
