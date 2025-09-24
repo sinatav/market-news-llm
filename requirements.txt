@@ -4,3 +4,4 @@ numpy=1.24.4
 setuptools==59.2.0
 ccxt==4.5.5
 yfinance==0.2.66
+fastapi==0.117.1
